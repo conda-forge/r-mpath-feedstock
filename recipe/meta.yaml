@@ -1,4 +1,4 @@
-{% set version = "0.4-2.27" %}
+{% set version = "0.4-2.29" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/mpath_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/mpath/mpath_{{ version }}.tar.gz
-  sha256: db30213c3db0a95b85579f11e26ce6457ed17e32f93f2077c120007a862b6e3e
+  sha256: cc27f8097e0612bb8a938038be1a21696fae7fb771d4d0e77d57e5cc405e7c1c
 
 build:
   number: 0
