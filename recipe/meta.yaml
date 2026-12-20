@@ -3,7 +3,7 @@
 
 package:
   name: r-mpath
-  version: {{ version|replace('-', '_') }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: db30213c3db0a95b85579f11e26ce6457ed17e32f93f2077c120007a862b6e3e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
